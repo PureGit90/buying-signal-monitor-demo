@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sig_001",
+    "company": "Meridian Logistics Inc.",
+    "source": "SEC EDGAR",
+    "signal_type": "8-K Filing",
+    "raw_text": "Meridian Logistics Inc. (MRDL) filed Form 8-K on June 29, 2026 disclosing entry into a new credit facility agreement of $50M with First National Bank to fund expansion of its fulfillment operations. The company expects to deploy capital within Q3 2026 toward technology modernization and warehouse capacity.",
+    "timestamp": "2026-06-29T14:32:00Z",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MRDL"
+  },
+  {
+    "id": "sig_002",
+    "company": "Apex Distribution Partners",
+    "source": "Job Board",
+    "signal_type": "Hiring Signal",
+    "raw_text": "Apex Distribution Partners is hiring: VP of Digital Transformation (5 openings in last 30 days), Senior ERP Implementation Manager, 3x Supply Chain Automation Analysts. Location: Dallas, TX. The company recently promoted a new CTO in April 2026.",
+    "timestamp": "2026-06-29T11:15:00Z",
+    "url": "https://www.linkedin.com/jobs/search/?keywords=Apex+Distribution+Partners"
+  },
+  {
+    "id": "sig_003",
+    "company": "Clearwater B2B Solutions",
+    "source": "News Feed",
+    "signal_type": "Press Release",
+    "raw_text": "Clearwater B2B Solutions announced today a $12M Series B funding round led by Venture Growth Partners. CEO James Hartley stated the capital will accelerate go-to-market expansion and investment in outbound sales infrastructure. The company plans to 3x its SDR team by Q4 2026.",
+    "timestamp": "2026-06-28T16:45:00Z",
+    "url": "https://www.businesswire.com/news/clearwater-b2b-series-b"
+  },
+  {
+    "id": "sig_004",
+    "company": "Vantage Industrial Supply",
+    "source": "SEC EDGAR",
+    "signal_type": "DEF 14A Proxy",
+    "raw_text": "Vantage Industrial Supply proxy filing reveals board approval of $8M technology modernization budget for FY2027, including evaluation of sales intelligence and CRM platforms. The board has mandated a vendor selection process to begin Q3 2026.",
+    "timestamp": "2026-06-28T09:20:00Z",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=VNTG"
+  },
+  {
+    "id": "sig_005",
+    "company": "PrimeSource Wholesale",
+    "source": "Job Board",
+    "signal_type": "Hiring Signal",
+    "raw_text": "PrimeSource Wholesale posted 2 new roles this week: Director of Sales Operations and Revenue Operations Analyst. Job descriptions reference 'implementation of intent data platforms' and 'building outbound signal workflows'. Budget authority indicated at $500K+ procurement.",
+    "timestamp": "2026-06-29T08:00:00Z",
+    "url": "https://www.indeed.com/cmp/primesource-wholesale"
+  },
+  {
+    "id": "sig_006",
+    "company": "Stellar Components Corp",
+    "source": "News Feed",
+    "signal_type": "Acquisition",
+    "raw_text": "Stellar Components Corp completed acquisition of rival MidWest Parts Distribution for $34M. Post-merger integration team formed. New combined entity will unify sales processes across 3 product lines and 400 existing accounts by end of FY2026.",
+    "timestamp": "2026-06-27T13:30:00Z",
+    "url": "https://www.reuters.com/business/stellar-components-acquisition"
+  },
+  {
+    "id": "sig_007",
+    "company": "Cascade Trade Networks",
+    "source": "SEC EDGAR",
+    "signal_type": "10-Q Filing",
+    "raw_text": "Cascade Trade Networks Q1 2026 10-Q filing shows 34% YoY revenue growth. Management commentary highlights 'pipeline velocity' as the key growth lever and calls out plans to invest in 'automated lead qualification and outbound enrichment tooling' in the upcoming fiscal year.",
+    "timestamp": "2026-06-26T10:00:00Z",
+    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CSCD"
+  },
+  {
+    "id": "sig_008",
+    "company": "NorthBridge Manufacturing",
+    "source": "News Feed",
+    "signal_type": "Leadership Change",
+    "raw_text": "NorthBridge Manufacturing announced John Reeves as new Chief Revenue Officer, effective July 1, 2026. Reeves previously built outbound programs at two B2B SaaS companies and is known for deploying intent-signal-based prospecting at scale. Press release notes a full GTM strategy review is underway.",
+    "timestamp": "2026-06-29T07:00:00Z",
+    "url": "https://www.prnewswire.com/northbridge-cro-announcement"
+  }
+]
